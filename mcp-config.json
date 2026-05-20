@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "serverfile": {
+      "url": "https://zhouyon-vlomcp.hf.space/api/v2/mcp/filesystem"
+    }
+  }
+}
